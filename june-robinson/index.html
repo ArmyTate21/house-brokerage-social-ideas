@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>June Dee Robinson, REALTOR® | House Brokerage | Bridgeport, Decatur &amp; DFW</title>
+  <meta name="description" content="June Dee Robinson, REALTOR® with House Brokerage. Plum crazy about real estate in Bridgeport, Decatur, and all of DFW. Homes, land, lake, and ranch properties. Licensed in Texas since 2015.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+
+:root{
+  --plum:#481864; --plum-deep:#2F0E44; --plum-mid:#6E1F8A; --plum-bright:#7C2498;
+  --lavender:#F7F2FA; --cream:#FFFDF8; --ivory:#FBF6EE; --paper:#F3EBF7;
+  --blue-deep:#2B4D8F; --blue:#3E66B3; --blue-soft:#6F8EC8;
+  --gold:#D8B44B; --gold-light:#E3C46D; --gold-deep:#B8912E;
+  --sage:#5F7A58; --sage-light:#7A946F;
+  --ink:#241C28; --muted:#5C5560; --soft:#8A7F90;
+  --line:rgba(72,24,100,.14); --line-strong:rgba(72,24,100,.22);
+  --shadow:0 20px 50px rgba(36,16,48,.13);
+  --shadow-lg:0 30px 70px rgba(36,16,48,.18);
+  --radius:22px;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"DM Sans","Source Sans 3",system-ui,-apple-system,sans-serif;
+  --nav-h:84px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.65;
+  font-size:17px;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img,svg,video{max-width:100%;display:block}
+a{color:var(--plum-mid);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--plum)}
+.skip{position:absolute;left:-999px;top:0;background:var(--plum);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:12px;top:12px}
+.wrap{width:min(1160px, calc(100% - 40px));margin:0 auto}
+.wrap-wide{width:min(1240px, calc(100% - 40px));margin:0 auto}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.15;letter-spacing:-.01em;margin:0 0 .4em;color:var(--plum-deep);font-weight:600}
+h1{font-size:clamp(2.15rem, 4.6vw, 3.85rem)}
+h2{font-size:clamp(1.85rem, 3.2vw, 2.85rem)}
+h3{font-size:clamp(1.25rem, 2vw, 1.6rem)}
+p{margin:0 0 1em}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-family:var(--sans);font-weight:600;font-size:.78rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--gold-deep);
+}
+.eyebrow::before,.eyebrow::after{content:"";width:18px;height:1px;background:currentColor;opacity:.7}
+.eyebrow.light{color:var(--gold-light)}
+.eyebrow.plum{color:var(--plum-mid)}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  border:0;cursor:pointer;font-family:var(--sans);font-weight:650;font-size:.95rem;
+  letter-spacing:.02em;border-radius:999px;padding:.92rem 1.35rem;
+  text-decoration:none;transition:transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease;
+  line-height:1;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn-plum{background:linear-gradient(180deg,var(--plum-bright),var(--plum));color:#fff;box-shadow:0 10px 24px rgba(72,24,100,.28)}
+.btn-plum:hover{color:#fff;background:linear-gradient(180deg,var(--plum-mid),var(--plum-deep))}
+.btn-gold{background:linear-gradient(180deg,var(--gold-light),var(--gold));color:var(--plum-deep);box-shadow:0 8px 20px rgba(184,145,46,.28)}
+.btn-gold:hover{color:var(--plum-deep)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:#fff;color:var(--plum)}
+.btn-outline{background:transparent;color:var(--plum);border:1.5px solid var(--plum-mid)}
+.btn-outline:hover{background:var(--plum);color:#fff}
+.btn-sm{padding:.7rem 1.05rem;font-size:.86rem}
+
+/* NAV */
+.nav{
+  position:sticky;top:0;z-index:80;
+  height:var(--nav-h);
+  background:#FFFDF8;
+  border-bottom:1px solid var(--line);
+}
+section, #top{scroll-margin-top:calc(var(--nav-h) + 16px)}
+.nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{display:flex;align-items:center;flex:0 0 auto;text-decoration:none}
+.logo img{height:46px;width:auto}
+.nav-links{display:flex;align-items:center;gap:1.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+.nav-links a:hover{color:var(--plum-mid)}
+.nav-cta{display:flex;align-items:center;gap:.85rem}
+.nav-phone{color:var(--plum);font-weight:700;text-decoration:none;font-size:.95rem;white-space:nowrap}
+.nav-phone:hover{color:var(--plum-mid)}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;padding:8px}
+.nav-toggle span,.nav-toggle span::before,.nav-toggle span::after{
+  display:block;height:2px;background:var(--plum);border-radius:2px;position:relative;transition:.2s
+}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:100%}
+.nav-toggle span{width:22px}
+.nav-toggle span::before{top:-7px}
+.nav-toggle span::after{top:7px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* HERO */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  min-height:calc(100svh - var(--nav-h));
+  display:flex;align-items:center;
+  background:
+    radial-gradient(1200px 500px at 80% 10%, rgba(62,102,179,.45), transparent 55%),
+    radial-gradient(900px 600px at 0% 80%, rgba(126,36,152,.35), transparent 50%),
+    linear-gradient(165deg, #2A1140 0%, #3A1860 38%, #2B4D8F 78%, #1C3368 100%);
+  padding:48px 0 0;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-bottom:120px}
+.hero h1{color:#fff;margin:.25em 0 .35em}
+.hero .lead{font-size:1.12rem;color:rgba(255,253,248,.9);max-width:38em;margin-bottom:1.6em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.8rem}
+.portrait-frame{
+  position:relative;justify-self:center;width:min(100%, 420px);
+}
+.portrait-frame img{
+  width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 15%;
+  border-radius:50%;
+  border:8px solid rgba(255,253,248,.92);
+  box-shadow:0 0 0 3px var(--gold), 0 30px 60px rgba(0,0,0,.35);
+}
+.portrait-frame .ring{
+  position:absolute;inset:-14px;border-radius:50%;
+  border:1px solid rgba(227,196,109,.45);pointer-events:none;
+}
+.hero-meadow{position:absolute;left:0;right:0;bottom:-2px;z-index:1;width:100%;height:220px;pointer-events:none}
+.trust{
+  position:relative;z-index:3;margin-top:-72px;
+}
+.trust-bar{
+  background:var(--cream);
+  border:1px solid var(--line);
+  border-radius:18px;
+  box-shadow:var(--shadow);
+  display:grid;grid-template-columns:repeat(4,1fr);
+  overflow:hidden;
+}
+.trust-item{padding:1.15rem 1.1rem;text-align:center}
+.trust-item + .trust-item{border-left:1px solid var(--line)}
+.trust-item strong{display:block;color:var(--plum);font-size:.92rem;letter-spacing:.01em}
+.trust-item span{display:block;color:var(--muted);font-size:.78rem;margin-top:.15rem}
+
+/* Sections */
+section{padding:88px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 48px}
+.section-head p{color:var(--muted);font-size:1.05rem}
+
+/* Area guides */
+.guides{background:linear-gradient(180deg, var(--lavender), var(--cream) 55%)}
+.tabs{display:flex;justify-content:center;gap:.5rem;flex-wrap:wrap;margin:0 0 28px}
+.tab{
+  border:1.5px solid var(--line-strong);background:#fff;color:var(--plum);
+  border-radius:999px;padding:.7rem 1.15rem;font-weight:650;font-family:var(--sans);
+  cursor:pointer;font-size:.92rem;
+}
+.tab[aria-selected="true"],.tab:hover{background:var(--plum);color:#fff;border-color:var(--plum)}
+.guide{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:28px;
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.guide.active{display:grid;grid-template-columns:1.05fr .95fr}
+.guide-copy{padding:2.2rem 2.1rem 2rem}
+.guide-copy h3{margin-top:.3rem}
+.guide-points{list-style:none;margin:1.1rem 0 1.4rem;padding:0}
+.guide-points li{position:relative;padding:0 0 .75rem 1.4rem}
+.guide-points li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:8px;height:8px;border-radius:50%;
+  background:var(--blue);box-shadow:0 0 0 3px rgba(62,102,179,.18);
+}
+.guide-art{
+  background:
+    radial-gradient(500px 280px at 80% 20%, rgba(227,196,109,.18), transparent 50%),
+    linear-gradient(180deg, #3A1860, #2B4D8F);
+  color:#fff;padding:2rem 1.8rem;display:flex;flex-direction:column;justify-content:space-between;min-height:100%;
+  position:relative;overflow:hidden;
+}
+.guide-art h4{color:#fff;font-size:1.35rem;margin-bottom:.6rem}
+.guide-art p,.guide-art li{color:rgba(255,253,248,.9);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0 1.2rem}
+.chip{
+  border:0;background:var(--lavender);color:var(--plum);font-weight:650;
+  border-radius:999px;padding:.45rem .8rem;cursor:pointer;font-family:var(--sans);font-size:.82rem;
+}
+.chip:hover,.chip:focus{background:var(--plum);color:#fff}
+
+/* Services */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pillar{
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:1.6rem 1.45rem 1.5rem;
+  box-shadow:0 10px 30px rgba(36,16,48,.06);
+}
+.pillar .icon{width:48px;height:48px;margin-bottom:1rem}
+.pillar h3{margin-bottom:.4rem}
+.pillar p{color:var(--muted);margin:0}
+.sold-banner{
+  margin-top:36px;border-radius:28px;overflow:hidden;color:#fff;
+  background:linear-gradient(105deg, var(--plum-deep) 0%, var(--plum-mid) 55%, var(--blue-deep) 100%);
+  display:grid;grid-template-columns:200px 1fr;gap:8px;align-items:end;
+  box-shadow:var(--shadow-lg);
+  min-height:280px;
+}
+.sold-banner img{width:100%;height:100%;object-fit:contain;object-position:center bottom;align-self:end;max-height:340px}
+.sold-copy{padding:2.1rem 2rem 2.1rem 1rem}
+.sold-copy h2{color:#fff}
+.sold-copy p{color:rgba(255,253,248,.9);max-width:38em}
+
+/* About */
+.about{background:var(--ivory)}
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start}
+.about-copy .quote{
+  margin:1.4rem 0 1.6rem;padding:1.1rem 1.2rem 1.1rem 1.3rem;
+  border-left:3px solid var(--gold);
+  background:linear-gradient(90deg, rgba(227,196,109,.14), transparent 80%);
+  font-family:var(--serif);font-style:italic;font-size:1.22rem;color:var(--plum-deep);
+}
+.about-copy .quote cite{display:block;font-family:var(--sans);font-style:normal;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:.45rem;font-weight:650}
+.about-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.about-photos img{width:100%;height:220px;object-fit:cover;border-radius:18px;border:1px solid var(--line)}
+.about-photos img.wide{grid-column:1/-1;height:240px;object-position:50% 40%}
+.video-col{position:sticky;top:calc(var(--nav-h) + 18px)}
+.video-frame{
+  background:#1a1020;border-radius:28px;overflow:hidden;
+  box-shadow:var(--shadow-lg);border:6px solid #fff;
+  aspect-ratio:9/16;max-width:360px;margin:0 auto;position:relative;
+}
+.video-frame video, .video-frame img.poster{width:100%;height:100%;object-fit:cover}
+.video-caption{text-align:center;color:var(--muted);font-size:.86rem;margin-top:.8rem}
+
+/* Reviews */
+.reviews{background:linear-gradient(180deg, var(--cream), var(--lavender) 90%)}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.35rem 1.3rem 1.2rem;
+  box-shadow:0 8px 24px rgba(36,16,48,.06);display:flex;flex-direction:column;
+}
+.stars{color:var(--gold-deep);letter-spacing:.12em;font-size:.9rem;margin-bottom:.55rem}
+.review p{flex:1;font-size:.95rem;color:var(--ink)}
+.review .who{margin-top:.6rem;font-weight:700;color:var(--plum);font-size:.9rem}
+.more-reviews{display:none;margin-top:18px}
+.more-reviews.open{display:grid}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:stretch}
+form, .contact-card{
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:1.8rem 1.6rem;
+  box-shadow:var(--shadow);
+}
+label{display:block;font-weight:650;font-size:.82rem;margin:0 0 .35rem;color:var(--plum-deep)}
+.field{margin-bottom:1rem}
+input,select,textarea{
+  width:100%;border:1.5px solid var(--line-strong);border-radius:12px;
+  padding:.75rem .85rem;font:inherit;background:var(--cream);color:var(--ink);
+}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--plum-mid);outline-offset:1px;border-color:var(--plum-mid)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-success{
+  display:none;background:var(--lavender);border:1px solid var(--line);border-radius:16px;
+  padding:1.2rem;color:var(--plum-deep);
+}
+.form-success.show{display:block}
+.contact-card{background:linear-gradient(180deg, var(--plum-deep), var(--plum));color:#fff}
+.contact-card h3{color:#fff}
+.contact-card a{color:#fff}
+.contact-list{list-style:none;margin:1rem 0 0;padding:0}
+.contact-list li{margin:0 0 1rem;padding-bottom:.9rem;border-bottom:1px solid rgba(255,255,255,.15)}
+.contact-list span{display:block;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-bottom:.15rem}
+
+/* Footer */
+footer{
+  background:var(--plum-deep);color:rgba(255,253,248,.86);padding:48px 0 28px;font-size:.95rem;
+}
+.footer-logo{background:var(--cream);border-radius:16px;padding:12px 16px;display:inline-block;margin-bottom:1.2rem}
+.footer-logo img{height:42px;width:auto}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px;margin-bottom:28px}
+footer a{color:var(--gold-light)}
+footer a:hover{color:#fff}
+.legal{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:.86rem;color:rgba(255,253,248,.75)}
+.legal a{font-size:12.5pt;font-weight:650}
+.eho{display:inline-flex;align-items:center;gap:.45rem;margin-top:.7rem}
+
+/* Star divider */
+.star-div{display:flex;align-items:center;justify-content:center;gap:12px;margin:8px 0 18px;color:var(--gold-deep)}
+.star-div::before,.star-div::after{content:"";height:1px;width:54px;background:linear-gradient(90deg, transparent, var(--gold), transparent)}
+
+
+.guide[hidden]{display:none !important}
+.guide.active{display:grid !important}
+.hero-meadow{overflow:visible}
+@media (max-width: 960px){
+  .guide.active{grid-template-columns:1fr}
+}
+@media (max-width: 760px){
+  .nav-panel{display:none}
+  .nav.is-open .nav-panel{
+    display:flex;flex-direction:column;align-items:stretch;gap:12px;
+    position:absolute;top:var(--nav-h);left:0;right:0;
+    background:#FFFDF8;padding:8px 22px 18px;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    z-index:81;
+  }
+  .nav.is-open .nav-links{
+    display:flex;flex-direction:column;align-items:flex-start;
+    position:static;padding:8px 0 4px;border:0;box-shadow:none;background:transparent;
+  }
+  .nav.is-open .nav-cta{
+    display:flex;flex-wrap:wrap;position:static;padding:8px 0 0;border:0;background:transparent;gap:.7rem;
+  }
+  .nav-links, .nav-cta{display:none}
+  .nav:not(.is-open) .nav-panel{display:none}
+}
+@media (min-width: 761px){
+  .nav-panel{display:flex;align-items:center;justify-content:flex-end;gap:18px;flex:1}
+  .nav-links,.nav-cta{display:flex}
+}
+
+/* Responsive */
+@media (max-width: 960px){
+  .hero-inner,.about-grid,.contact-grid,.guide.active{grid-template-columns:1fr}
+  .pillars,.review-grid,.more-reviews.open{grid-template-columns:1fr 1fr}
+  .sold-banner{grid-template-columns:160px 1fr}
+  .trust-bar{grid-template-columns:1fr 1fr}
+  .trust-item:nth-child(3),.trust-item:nth-child(4){border-top:1px solid var(--line)}
+  .trust-item:nth-child(3){border-left:0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .video-col{position:static;max-width:360px;margin:0 auto}
+  .portrait-frame{width:min(100%, 340px);margin:0 auto}
+  .hero-inner{padding-bottom:150px}
+}
+@media (max-width: 760px){
+  .nav-toggle{display:flex;align-items:center;justify-content:center}
+  .pillars,.review-grid,.more-reviews.open,.form-row,.trust-bar,.footer-grid{grid-template-columns:1fr}
+  .trust-item + .trust-item{border-left:0;border-top:1px solid var(--line)}
+  .sold-banner{grid-template-columns:1fr;text-align:center}
+  .sold-banner img{max-height:280px;margin:0 auto}
+  .sold-copy{padding:0 1.4rem 1.8rem}
+  .hero-actions{justify-content:flex-start}
+  section{padding:64px 0}
+  .wrap,.wrap-wide{width:min(1160px, calc(100% - 28px))}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .btn{transition:none}
+}
+
+  </style>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <defs>
+    <linearGradient id="petalBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8AA8DC"/>
+      <stop offset="40%" stop-color="#3E66B3"/>
+      <stop offset="100%" stop-color="#2B4D8F"/>
+    </linearGradient>
+    <linearGradient id="petalTip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8F4E8"/>
+      <stop offset="100%" stop-color="#D8B44B"/>
+    </linearGradient>
+  </defs>
+  <symbol id="bluebonnet" viewBox="0 0 80 160">
+    <path d="M40 158 C39 120, 41 90, 39 62" fill="none" stroke="#4E7048" stroke-width="2.2" stroke-linecap="round"/>
+    <g fill="#5F7A58">
+      <ellipse cx="28" cy="112" rx="11" ry="5" transform="rotate(-28 28 112)"/>
+      <ellipse cx="22" cy="118" rx="10" ry="4.4" transform="rotate(-8 22 118)"/>
+      <ellipse cx="30" cy="124" rx="9" ry="4" transform="rotate(18 30 124)"/>
+      <ellipse cx="52" cy="114" rx="11" ry="5" transform="rotate(26 52 114)"/>
+      <ellipse cx="58" cy="121" rx="10" ry="4.3" transform="rotate(8 58 121)"/>
+      <ellipse cx="50" cy="127" rx="9" ry="4" transform="rotate(-16 50 127)"/>
+    </g>
+    <!-- spike of florets -->
+    <g>
+      <ellipse cx="40" cy="18" rx="3.2" ry="5" fill="url(#petalTip)"/>
+      <ellipse cx="40" cy="28" rx="5.5" ry="7" fill="url(#petalBlue)"/>
+      <ellipse cx="33.5" cy="36" rx="5.2" ry="6.4" fill="url(#petalBlue)"/>
+      <ellipse cx="46.5" cy="36" rx="5.2" ry="6.4" fill="url(#petalBlue)"/>
+      <ellipse cx="40" cy="42" rx="6" ry="7" fill="url(#petalBlue)"/>
+      <ellipse cx="31.5" cy="48" rx="5.6" ry="6.6" fill="#2B4D8F"/>
+      <ellipse cx="48.5" cy="48" rx="5.6" ry="6.6" fill="#3258A0"/>
+      <ellipse cx="40" cy="54" rx="6.2" ry="7" fill="url(#petalBlue)"/>
+      <ellipse cx="31" cy="61" rx="5.8" ry="6.4" fill="#2B4D8F"/>
+      <ellipse cx="49" cy="61" rx="5.8" ry="6.4" fill="url(#petalBlue)"/>
+      <ellipse cx="40" cy="68" rx="6" ry="6.8" fill="#3E66B3"/>
+      <ellipse cx="33" cy="75" rx="5.2" ry="5.8" fill="#2B4D8F"/>
+      <ellipse cx="47" cy="75" rx="5.2" ry="5.8" fill="#3E66B3"/>
+      <circle cx="40" cy="16" r="1.5" fill="#FFFDF8"/>
+      <circle cx="40" cy="30" r="1.3" fill="rgba(255,253,248,.55)"/>
+    </g>
+  </symbol>
+  <symbol id="lone-star" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12 2.2l2.4 7.3h7.6l-6.1 4.5 2.3 7.2L12 16.8 5.8 21.2l2.3-7.2L2 9.5h7.6z"/>
+  </symbol>
+  <symbol id="eho-house" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12 3 2 12h2v9h7v-6h2v6h7v-9h2L12 3z"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="wrap-wide nav-inner">
+    <a class="logo" href="#top" aria-label="House Brokerage — June Robinson home">
+      <img src="assets/logo-nav.png" alt="House Brokerage">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navPanel" aria-label="Open menu"><span></span></button>
+    <div class="nav-panel" id="navPanel">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top">Home</a></li>
+      <li><a href="#area-guides">Area Guides</a></li>
+      <li><a href="#buy-sell">Buy &amp; Sell</a></li>
+      <li><a href="#meet-june">Meet June</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:19402307099">(940) 230-7099</a>
+      <a class="btn btn-plum btn-sm" href="#contact">Message June</a>
+    </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <p class="eyebrow light">Plum Crazy About Real Estate</p>
+      <h1>Your neighbor in Bridgeport &amp; Decatur — and across all of DFW.</h1>
+      <p class="lead">I'm June Robinson, a Texas REALTOR® with House Brokerage. I help people buy and sell homes, land, lake places, ranch acreage, and commercial property. If it has an address, I can help — and I'll walk with you until you feel at home.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="tel:19402307099">Call (940) 230-7099</a>
+        <a class="btn btn-ghost" href="#area-guides">Explore Area Guides</a>
+        <a class="btn btn-ghost" href="#contact" data-intent="valuation">Request a Home Valuation</a>
+      </div>
+    </div>
+    <div class="portrait-frame">
+      <span class="ring" aria-hidden="true"></span>
+      <img src="assets/portrait-lavender.jpg" alt="June Dee Robinson, REALTOR® with House Brokerage, smiling in a lavender sweater">
+    </div>
+  </div>
+  
+<svg class="hero-meadow" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 188 C 120 150, 220 130, 340 148 C 460 166, 540 120, 680 128 C 840 136, 940 96, 1100 118 C 1240 134, 1340 128, 1440 150 L 1440 240 L 0 240 Z" fill="#24102F"/>
+  <path d="M0 200 C 160 170, 280 175, 420 190 C 600 210, 760 160, 940 176 C 1120 192, 1280 180, 1440 198 L 1440 240 L 0 240 Z" fill="#1A0A24"/>
+  <!-- fence -->
+  <g stroke="#C9B06A" stroke-width="2" fill="none" opacity=".55">
+    <path d="M40 188 V 228 M 80 182 V 228 M 120 186 V 228 M 160 180 V 228 M 200 185 V 228 M 240 178 V 228"/>
+    <path d="M40 200 H 240"/>
+    <path d="M40 214 H 240"/>
+  </g>
+  <use href="#bluebonnet" x="60" y="70" width="46" height="92"/>
+  <use href="#bluebonnet" x="110" y="86" width="40" height="80"/>
+  <use href="#bluebonnet" x="160" y="64" width="52" height="104"/>
+  <use href="#bluebonnet" x="230" y="90" width="36" height="72"/>
+  <use href="#bluebonnet" x="1180" y="68" width="50" height="100"/>
+  <use href="#bluebonnet" x="1240" y="86" width="40" height="80"/>
+  <use href="#bluebonnet" x="1298" y="74" width="48" height="96"/>
+  <use href="#bluebonnet" x="1355" y="92" width="34" height="68"/>
+  <use href="#bluebonnet" x="680" y="118" width="28" height="56" opacity=".7"/>
+  <use href="#bluebonnet" x="720" y="126" width="24" height="48" opacity=".6"/>
+</svg>
+
+</section>
+
+<div class="wrap trust">
+  <div class="trust-bar" role="list">
+    <div class="trust-item" role="listitem"><strong>North Texas Local Since 1984</strong><span>Wise, Denton, Tarrant &amp; Parker Counties</span></div>
+    <div class="trust-item" role="listitem"><strong>Licensed REALTOR® Since 2015</strong><span>Texas License #653078</span></div>
+    <div class="trust-item" role="listitem"><strong>Homes, Land, Lake &amp; Ranch</strong><span>If it has an address, I can help</span></div>
+    <div class="trust-item" role="listitem"><strong>Serving All of DFW</strong><span>Based in Bridgeport, ready metro-wide</span></div>
+  </div>
+</div>
+
+<section class="guides" id="area-guides">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow plum">Area Guides</p>
+      <div class="star-div" aria-hidden="true"><svg width="16" height="16"><use href="#lone-star"/></svg></div>
+      <h2>Bridgeport, Decatur, and the North Texas communities I know by heart</h2>
+      <p>I have lived and worked in this corner of Texas since 1984. These guides are here to help you get a feel for the land, the lakes, the town squares, and the drive into DFW — so you can decide what fits your next chapter.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Area guides">
+      <button class="tab" role="tab" id="tab-bridgeport" aria-selected="true" aria-controls="guide-bridgeport">Bridgeport</button>
+      <button class="tab" role="tab" id="tab-decatur" aria-selected="false" aria-controls="guide-decatur">Decatur</button>
+      <button class="tab" role="tab" id="tab-dfw" aria-selected="false" aria-controls="guide-dfw">All of DFW &amp; North Texas</button>
+    </div>
+
+    <article class="guide active" id="guide-bridgeport" role="tabpanel" aria-labelledby="tab-bridgeport">
+      <div class="guide-copy">
+        <p class="eyebrow plum">Wise County</p>
+        <h3>Bridgeport &amp; Lake Bridgeport</h3>
+        <p>Bridgeport sits in the rolling hills of Wise County, about 40 miles northwest of downtown Fort Worth — a lakeside, small-town pace with a straight shot back into the metro when you need it.</p>
+        <ul class="guide-points">
+          <li><strong>Lake Bridgeport</strong> is a nearly 12,000-acre TRWD reservoir with a rocky bottom and clear blue water — a favorite for boating, fishing, and weekends on the water. A free public boat ramp sits near the dam, and the lake is open around the clock.</li>
+          <li><strong>Historic Halsell Street</strong> is the town's walkable main street for local dining and everyday stops.</li>
+          <li><strong>Northwest OHV Park</strong> (Endeavour Bridgeport Off-Road Park) draws riders and outdoor weekends just outside town.</li>
+          <li><strong>Bridgeport ISD</strong> serves Bridgeport, Lake Bridgeport, Runaway Bay, and western Wise County (always confirm campus assignment by address).</li>
+          <li>Housing here ranges from in-town homes to lakeside and acreage living, including nearby Runaway Bay.</li>
+          <li>The drive to Fort Worth is typically about 45–55 minutes, depending on where you start and the time of day.</li>
+        </ul>
+        <button class="btn btn-plum btn-sm" type="button" data-ask="Bridgeport">Ask June About Bridgeport</button>
+      </div>
+      <div class="guide-art">
+        <div>
+          <h4>A feel for the place</h4>
+          <p>Sunrise on the lake, a quiet county road, and still close enough to Fort Worth for work, airports, and a night out. I live here — at Robinson's Rockin' R Farm — and I love showing this area to people who want room to breathe without leaving North Texas behind.</p>
+        </div>
+        <svg viewBox="0 0 360 180" aria-hidden="true" style="width:100%;height:160px;margin-top:auto">
+          <use href="#bluebonnet" x="20" y="20" width="50" height="100"/>
+          <use href="#bluebonnet" x="70" y="40" width="40" height="80"/>
+          <use href="#bluebonnet" x="250" y="16" width="54" height="108"/>
+          <use href="#bluebonnet" x="300" y="38" width="42" height="84"/>
+        </svg>
+      </div>
+    </article>
+
+    <article class="guide" id="guide-decatur" role="tabpanel" aria-labelledby="tab-decatur" hidden>
+      <div class="guide-copy">
+        <p class="eyebrow plum">Wise County Seat</p>
+        <h3>Decatur &amp; the Courthouse Square</h3>
+        <p>Decatur is the county seat of Wise County, anchored by a historic square and sitting on the Highway 287 and 380 corridors toward Denton and Fort Worth.</p>
+        <ul class="guide-points">
+          <li>The <strong>1896 Wise County Courthouse</strong> — pink granite, designed by J. Riely Gordon in the Romanesque Revival style — stands at the heart of the historic Town Square, with shops, dining, and community events around it.</li>
+          <li>Just outside town, the <strong>Lyndon B. Johnson National Grasslands</strong> offer more than 20,000 acres for camping, hiking, horseback riding, fishing, and hunting.</li>
+          <li>Nearby recreation also includes local wineries and outdoor sporting grounds.</li>
+          <li><strong>Decatur ISD</strong> serves the city and surrounding area (confirm zoning by address).</li>
+          <li>You'll find a mix of historic homes near the square, newer neighborhoods, and surrounding acreage.</li>
+          <li>US-287 and US-380 make the trip toward Denton and Fort Worth straightforward — often around 40 minutes to Fort Worth, depending on traffic and your starting point.</li>
+        </ul>
+        <button class="btn btn-plum btn-sm" type="button" data-ask="Decatur">Ask June About Decatur</button>
+      </div>
+      <div class="guide-art">
+        <div>
+          <h4>A feel for the place</h4>
+          <p>A pink-granite courthouse, a square you can walk, grassland just up the road, and highways that still get you to the metro. Decatur is where small-town Texas and North Texas convenience meet — and I spend a lot of time helping people buy and sell here.</p>
+        </div>
+        <svg viewBox="0 0 360 180" aria-hidden="true" style="width:100%;height:160px;margin-top:auto">
+          <use href="#bluebonnet" x="30" y="24" width="48" height="96"/>
+          <use href="#bluebonnet" x="80" y="44" width="36" height="72"/>
+          <use href="#bluebonnet" x="260" y="20" width="52" height="104"/>
+          <use href="#bluebonnet" x="308" y="40" width="40" height="80"/>
+        </svg>
+      </div>
+    </article>
+
+    <article class="guide" id="guide-dfw" role="tabpanel" aria-labelledby="tab-dfw" hidden>
+      <div class="guide-copy">
+        <p class="eyebrow plum">Dallas–Fort Worth &amp; Beyond</p>
+        <h3>All of DFW &amp; North Texas</h3>
+        <p>I am based in Bridgeport, but I work with buyers and sellers across the metro and the counties that ring it. If you are relocating, moving closer to town, or looking for land a little farther out, we can start the search together.</p>
+        <p style="margin-bottom:.4rem"><strong>Counties I regularly serve</strong></p>
+        <p>Wise, Denton, Tarrant, Parker, Dallas, Montague, Cooke, Jack, and Palo Pinto.</p>
+        <p style="margin-bottom:.4rem"><strong>Communities I know well</strong></p>
+        <div class="chips" aria-label="Ask June about a community">
+          <button class="chip" type="button" data-ask="Boyd">Boyd</button>
+          <button class="chip" type="button" data-ask="Paradise">Paradise</button>
+          <button class="chip" type="button" data-ask="Rhome">Rhome</button>
+          <button class="chip" type="button" data-ask="Springtown">Springtown</button>
+          <button class="chip" type="button" data-ask="Justin">Justin</button>
+          <button class="chip" type="button" data-ask="Ponder">Ponder</button>
+          <button class="chip" type="button" data-ask="Runaway Bay">Runaway Bay</button>
+          <button class="chip" type="button" data-ask="Denton">Denton</button>
+          <button class="chip" type="button" data-ask="Fort Worth">Fort Worth</button>
+          <button class="chip" type="button" data-ask="elsewhere in DFW">Elsewhere in DFW</button>
+        </div>
+        <button class="btn btn-plum btn-sm" type="button" data-ask="the DFW metro">Ask June About DFW</button>
+      </div>
+      <div class="guide-art">
+        <div>
+          <h4>From the farm to the metro</h4>
+          <p>Some clients want a place on the lake. Some want a neighborhood closer to work or school. Some are bringing a business or a piece of land into the picture. Tell me what you are hoping for, and I will help you look in the parts of North Texas that actually fit.</p>
+        </div>
+        <svg viewBox="0 0 360 180" aria-hidden="true" style="width:100%;height:160px;margin-top:auto">
+          <use href="#bluebonnet" x="24" y="28" width="46" height="92"/>
+          <use href="#bluebonnet" x="270" y="22" width="50" height="100"/>
+          <use href="#bluebonnet" x="318" y="42" width="36" height="72"/>
+        </svg>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="buy-sell">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow plum">Buyers, Sellers &amp; More</p>
+      <div class="star-div" aria-hidden="true"><svg width="16" height="16"><use href="#lone-star"/></svg></div>
+      <h2>If it has an address, I can help.</h2>
+      <p>Single-family homes, land and acreage, lake properties, ranch tracts, rentals, and commercial real estate. Buying or selling can feel heavy. My job is to take as much of that weight as I can, so you can stay focused on what comes next.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+          <rect width="48" height="48" rx="14" fill="#F7F2FA"/>
+          <path d="M10 24 L24 12 L38 24 V38 H30 V28 H18 V38 H10 Z" fill="none" stroke="#481864" stroke-width="2"/>
+        </svg>
+        <h3>Home Buyer's Guide</h3>
+        <p>Whether you are buying your first house, moving closer to family, or looking for a place on the lake, I will help you think through the property, the land, and the details — and I will not let you settle for a deal that is not fair.</p>
+      </article>
+      <article class="pillar">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+          <rect width="48" height="48" rx="14" fill="#F7F2FA"/>
+          <path d="M14 34 V20 H34 V34 M14 20 L24 12 L34 20" fill="none" stroke="#481864" stroke-width="2"/>
+          <path d="M20 34 V26 H28 V34" fill="none" stroke="#6E1F8A" stroke-width="2"/>
+        </svg>
+        <h3>Home Seller's Guide</h3>
+        <p>I will help you prepare, price, and present your home or land with care, then stay close through every question, repair conversation, and signature — including the ones that come in the evening.</p>
+      </article>
+      <article class="pillar">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+          <rect width="48" height="48" rx="14" fill="#F7F2FA"/>
+          <path d="M8 32 C14 24, 20 28, 24 22 C28 28, 34 20, 40 28 V36 H8 Z" fill="none" stroke="#2B4D8F" stroke-width="2"/>
+          <circle cx="34" cy="16" r="3" fill="#D8B44B"/>
+        </svg>
+        <h3>Land, Lake, Ranch &amp; Commercial</h3>
+        <p>Lots to build on, acreage, Lake Bridgeport getaways, ranch land, and commercial property. We will look at utilities, access, and the practical questions early, so you can move forward with clear eyes.</p>
+      </article>
+    </div>
+
+    <div class="sold-banner">
+      <img src="assets/sold-cutout.png" alt="June Robinson holding a purple sign that reads SOLD! And I Can Sell Yours, Too!">
+      <div class="sold-copy">
+        <p class="eyebrow light">Seller Spotlight</p>
+        <h2>SOLD! And I Can Sell Yours, Too!</h2>
+        <p>Ready to find out what your home, land, or lake place could be worth in today's market? I would be glad to put together a complimentary valuation and walk you through the next step — with no pressure, just a clear conversation.</p>
+        <a class="btn btn-gold" href="#contact" data-intent="valuation">Request a Free Home Valuation</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="meet-june">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <p class="eyebrow plum">Meet June</p>
+      <h2>A Texas girl, a servant's heart, and a farm in Bridgeport.</h2>
+      <p>I'm a Texas girl — born and raised. I have lived and worked in the Wise, Denton, Tarrant, and Parker County areas since 1984, and I have been a licensed Texas REALTOR® since 2015. Today I serve with House Brokerage, helping people buy, sell, and rent property all over North Texas and the DFW metro.</p>
+      <p>Home for me is Robinson's Rockin' R Farm in Bridgeport. When I'm not walking a property with a client, you'll often find me on Lake Bridgeport or out fishing with my husband of more than 40 years — and spoiling our grandbaby whenever I get the chance.</p>
+      <p>I came into real estate because I genuinely care about people. Buying or selling is a big, stressful moment in a life. I would love to help lift that burden, tell you the truth even when it's uncomfortable, and stay with you until the keys are in the right hands.</p>
+      <blockquote class="quote">
+        “Whoever wants to be great must become a servant.”
+        <cite>Matthew 20:26 — a verse on my truck, and a rule I try to live by</cite>
+      </blockquote>
+      <div class="about-photos">
+        <img class="wide" src="assets/fireplace.jpg" alt="June Robinson seated by a fireplace in a professional portrait">
+        <img src="assets/truck.jpg" alt="June Robinson standing beside her purple branded SUV. The tailgate reads Plum Crazy About Real Estate.">
+        <img src="assets/portrait-floral.jpg" alt="June Robinson smiling in a floral blouse">
+      </div>
+    </div>
+    <div class="video-col">
+      <div class="video-frame">
+        <video
+          id="meetVideo"
+          controls
+          playsinline
+          preload="metadata"
+          poster="assets/meet-june-poster.jpg"
+          title="Meet June Robinson, REALTOR® with House Brokerage">
+          <source src="assets/meet-june.mp4" type="video/mp4">
+          Your browser can display a photo of June, but the intro video needs a modern browser.
+        </video>
+      </div>
+      <p class="video-caption">Meet June — a short introduction (1:29)</p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow plum">Client Testimonials</p>
+      <div class="star-div" aria-hidden="true"><svg width="16" height="16"><use href="#lone-star"/></svg></div>
+      <h2>Kind words from people I've been honored to serve</h2>
+      <p>These are real notes from past clients, in their own words. I don't take a single one for granted.</p>
+    </div>
+    <div class="review-grid">
+      <article class="review">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>“I don't know how we got so lucky. Just picking a relator with no recommendations, and getting the best one in the world was pure luck.”</p>
+        <div class="who">Steve Clark</div>
+      </article>
+      <article class="review">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>“She is a woman of principle. June puts faith and family above all things, and loves to help you do the same. She is a realtor that will not let you settle, and will fight for you when she knows something isn’t a fair deal… She does this because she wants your family to be truly happy in your home.”</p>
+        <div class="who">Logan H.</div>
+      </article>
+      <article class="review">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>“June was invaluable in the sale of our home. She guided us through everything and there was so much we weren't even aware of… She is honest, highly knowledgeable, and goes above and beyond. I would recommend her to anyone looking for a realtor. She is one in a million.”</p>
+        <div class="who">Sharon Hardy</div>
+      </article>
+      <article class="review">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>“Me and My Husband were first time home buyers and we were referred to Mrs. June Robinson. From the beginning of the process to the end June stayed by my family's side and was always looking out for our best interest the entire time… I will forever refer others to her.”</p>
+        <div class="who">H. Davis</div>
+      </article>
+      <article class="review">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>“She gives her all to satisfying her clients. She makes it her mission to help you get what you really want. I have sold 2 houses and bought 2 houses through June and I am very satisfied with what she did for me.”</p>
+        <div class="who">Kayla G.</div>
+      </article>
+      <article class="review">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>“Excellent, professional, hard-working on our house purchase. Had to deal with difficult sellers and kept her calm — persevered and kept us informed every step of the way. There is no one better that we have ever dealt with. Highly recommend.”</p>
+        <div class="who">Gay B.</div>
+      </article>
+    </div>
+
+    <div class="more-reviews review-grid" id="moreReviews">
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“June is a great agent to work with!!!”</p><div class="who">Paul Estes</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“Very professional and on top of it at all times.”</p><div class="who">Jim G.</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“June went above and beyond helping us through the whole process, answering every question we had even late in the evenings. She is a gem!”</p><div class="who">Sam and Patty D.</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“We want to appreciate the professional help for the best realtor agent and business adviser we ever met, God bless you!!!”</p><div class="who">Juan and Leticia M.</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“She is honest, caring, christian Realtor who works very hard to sale or find your dream home.”</p><div class="who">Marsha B.</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“What a wonderful woman she is, she always kept in contact with me, let me know what was happening. She is honest and does what she says. Thank you so much!”</p><div class="who">Felicia H.</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“June made our move from Massachusetts to Texas in 2019 go very smooth by going above and beyond finding us a beautiful home.”</p><div class="who">Kathy Hill</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“June worked very hard to help us fine what we could afford. We had to find a home in 2 months. With June we had a great experience and she was there with us through every step.”</p><div class="who">C. Rose</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“June has been amazing to talk to about real estate with! she knows her stuff!”</p><div class="who">Phillip S</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“Five stars. Very honest person.”</p><div class="who">Tom A.</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“I enjoyed my experience with you. You were always very informative. And best of all, you were so patient with me and always explained everything and answered all of my questions. Thank you for taking me on as your client. :-)”</p><div class="who">K.G.</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“June went above and beyond to help us with our home purchase.”</p><div class="who">Nancy L.</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“June was great! I have been recommending her to everyone I know in case they maybe looking soon. Thank you so much June!”</p><div class="who">Chrissy R.</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“June is an excellent realtor!! She is very patient and works with you on your schedule. She helps you find the perfect house and will not stop until your satisfied! She sold my house for me and found my new perfect house!”</p><div class="who">Starr S.</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“June's compassion is genuine ~ She puts herself in your shoes to walk the journey with you because she loves people and wants the very best for others!”</p><div class="who">Lynda R.</div></article>
+      <article class="review"><div class="stars" aria-hidden="true">★★★★★</div><p>“June is Awesome. She will work her tail off for you.”</p><div class="who">Melissa B.</div></article>
+    </div>
+    <p style="text-align:center;margin-top:28px">
+      <button class="btn btn-outline" type="button" id="moreBtn" aria-expanded="false" aria-controls="moreReviews">Read More Reviews</button>
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow plum">Let's Talk</p>
+      <div class="star-div" aria-hidden="true"><svg width="16" height="16"><use href="#lone-star"/></svg></div>
+      <h2>I'd love to hear what you're hoping for.</h2>
+      <p>Call, email, or send a note below. I'll get back to you personally.</p>
+    </div>
+    <div class="contact-grid">
+      <form id="contactForm" novalidate>
+        <div class="form-success" id="formSuccess" role="status">
+          <strong>Thank you.</strong> I have your note and I'll be in touch soon. If you'd rather talk now, call me at <a href="tel:19402307099">(940) 230-7099</a>.
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="form-row">
+          <div class="field">
+            <label for="intent">I'm looking to</label>
+            <select id="intent" name="intent">
+              <option value="">Choose one…</option>
+              <option value="Buy">Buy</option>
+              <option value="Sell">Sell</option>
+              <option value="Land &amp; Acreage">Land &amp; Acreage</option>
+              <option value="Lake Property">Lake Property</option>
+              <option value="Relocate to DFW">Relocate to DFW</option>
+              <option value="Home Valuation">Get a Home Valuation</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="area">Area of interest</label>
+            <select id="area" name="area">
+              <option value="">Choose an area…</option>
+              <option>Bridgeport</option>
+              <option>Decatur</option>
+              <option>Runaway Bay</option>
+              <option>Boyd</option>
+              <option>Paradise</option>
+              <option>Rhome</option>
+              <option>Springtown</option>
+              <option>Justin</option>
+              <option>Ponder</option>
+              <option>Denton</option>
+              <option>Fort Worth</option>
+              <option>elsewhere in DFW</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell me a little about what you have in mind…"></textarea></div>
+        <button class="btn btn-plum" type="submit">Send a Message to June</button>
+        <p style="font-size:.8rem;color:var(--muted);margin:.8rem 0 0">This form is for your inquiry only. Submitting it does not create an agency relationship. I'll follow up to visit with you directly.</p>
+      </form>
+      <aside class="contact-card">
+        <h3>June Dee Robinson, REALTOR®</h3>
+        <p>House Brokerage, LLC</p>
+        <ul class="contact-list">
+          <li><span>Phone</span><a href="tel:19402307099">(940) 230-7099</a></li>
+          <li><span>Email</span><a href="mailto:June@HouseBrokerage.com">June@HouseBrokerage.com</a></li>
+          <li><span>Facebook</span><a href="https://www.facebook.com/JuneDRobinson" target="_blank" rel="noopener">facebook.com/JuneDRobinson</a></li>
+          <li><span>Office</span>House Brokerage<br>702 Houston St<br>Fort Worth, TX 76102</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="assets/logo-footer.png" alt="House Brokerage">
+        </div>
+        <p style="margin:0 0 .4rem"><strong>House Brokerage, LLC</strong></p>
+        <p>June Dee Robinson, REALTOR®<br>Texas Real Estate License #653078</p>
+        <p><a href="tel:19402307099">(940) 230-7099</a><br>
+        <a href="mailto:June@HouseBrokerage.com">June@HouseBrokerage.com</a></p>
+      </div>
+      <div>
+        <p><strong>Visit</strong></p>
+        <p>702 Houston St<br>Fort Worth, TX 76102</p>
+        <p><a href="#area-guides">Area Guides</a><br>
+        <a href="#buy-sell">Buy &amp; Sell</a><br>
+        <a href="#meet-june">Meet June</a><br>
+        <a href="#reviews">Reviews</a></p>
+      </div>
+      <div>
+        <p><strong>Required Consumer Notices</strong></p>
+        <p>
+          <a href="https://www.trec.texas.gov/sites/default/files/pdf-forms/IABS%201-2_1.pdf" target="_blank" rel="noopener">TREC Information About Brokerage Services</a><br><br>
+          <a href="https://www.trec.texas.gov/sites/default/files/pdf-forms/CN%201-5_0.pdf" target="_blank" rel="noopener">TREC Consumer Protection Notice</a>
+        </p>
+      </div>
+    </div>
+    <div class="legal">
+      <p>House Brokerage, LLC. All information is believed accurate but is not guaranteed and should be independently verified. Equal Housing Opportunity. REALTOR® is a registered collective membership mark of the National Association of REALTORS® and is used with permission. June Robinson is a licensed Texas real estate sales agent sponsored by House Brokerage, LLC.</p>
+      <p class="eho">
+        <svg width="18" height="18" aria-hidden="true"><use href="#eho-house"/></svg>
+        Equal Housing Opportunity
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const nav = document.getElementById('nav');
+  const toggle = document.getElementById('navToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    const open = nav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('is-open');
+    toggle.setAttribute('aria-expanded','false');
+  }));
+
+  // Tabs
+  const tabs = [...document.querySelectorAll('.tab')];
+  const panels = {
+    'tab-bridgeport': document.getElementById('guide-bridgeport'),
+    'tab-decatur': document.getElementById('guide-decatur'),
+    'tab-dfw': document.getElementById('guide-dfw')
+  };
+  function selectTab(id){
+    tabs.forEach(t => {
+      const on = t.id === id;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    Object.entries(panels).forEach(([key, el]) => {
+      const on = key === id;
+      el.classList.toggle('active', on);
+      if (on) el.removeAttribute('hidden');
+      else el.setAttribute('hidden','');
+    });
+  }
+  tabs.forEach(t => t.addEventListener('click', () => selectTab(t.id)));
+
+  // Ask June — prefill contact
+  function askJune(area, intent){
+    const areaEl = document.getElementById('area');
+    const intentEl = document.getElementById('intent');
+    const msg = document.getElementById('message');
+    const known = [...areaEl.options].map(o => o.value || o.textContent);
+    if (area){
+      const match = known.find(v => v.toLowerCase() === area.toLowerCase());
+      if (match) areaEl.value = match;
+      else {
+        // try adding temporarily
+        let found = false;
+        for (const opt of areaEl.options){
+          if ((opt.textContent||'').toLowerCase() === area.toLowerCase()){ areaEl.value = opt.value || opt.textContent; found=true; break; }
+        }
+        if (!found) areaEl.value = 'elsewhere in DFW';
+      }
+    }
+    if (intent) intentEl.value = intent;
+    const place = area || 'the area';
+    if (!msg.value){
+      if (intent === 'Home Valuation'){
+        msg.value = "Hi June, I would like a complimentary valuation for my property" + (area ? " in " + area : "") + ".";
+      } else {
+        msg.value = "Hi June, I'd like to learn more about " + place + ".";
+      }
+    }
+    document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+    setTimeout(() => document.getElementById('name').focus(), 400);
+  }
+  document.querySelectorAll('[data-ask]').forEach(btn => {
+    btn.addEventListener('click', () => askJune(btn.getAttribute('data-ask')));
+  });
+  document.querySelectorAll('[data-intent]').forEach(btn => {
+    btn.addEventListener('click', function(e){
+      // let the hash navigate, then prefill
+      const intent = btn.getAttribute('data-intent');
+      if (intent === 'valuation'){
+        setTimeout(() => askJune('', 'Home Valuation'), 50);
+      }
+    });
+  });
+
+  // Reviews
+  const moreBtn = document.getElementById('moreBtn');
+  const more = document.getElementById('moreReviews');
+  moreBtn.addEventListener('click', function(){
+    const open = more.classList.toggle('open');
+    moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    moreBtn.textContent = open ? 'Show Fewer Reviews' : 'Read More Reviews';
+  });
+
+  // Form
+  const form = document.getElementById('contactForm');
+  const success = document.getElementById('formSuccess');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!form.checkValidity()){ form.reportValidity(); return; }
+    success.classList.add('show');
+    form.querySelectorAll('input,select,textarea,button[type=submit]').forEach(el => {
+      if (el.type !== 'hidden') el.disabled = true;
+    });
+    success.scrollIntoView({behavior:'smooth', block:'nearest'});
+  });
+})();
+</script>
+</body>
+</html>
