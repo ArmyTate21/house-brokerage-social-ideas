@@ -195,6 +195,29 @@ section{padding:88px 0}
 }
 .chip:hover,.chip:focus{background:var(--plum);color:#fff}
 
+/* Area guide cards */
+.agroup{display:none}
+.agroup.active{display:block}
+.coverage{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.1rem 1.4rem;margin:0 0 26px;text-align:center;box-shadow:0 8px 24px rgba(36,16,48,.05)}
+.coverage p{margin:0 0 .4rem;color:var(--muted)}
+.coverage .chips{justify-content:center;margin:.6rem 0 .2rem}
+.coverage-dfw{margin:30px 0 0}
+.agrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.acard{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.acard-photo{margin:0;position:relative;aspect-ratio:3/2;background:var(--lavender);overflow:hidden}
+.acard-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.acard-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem .8rem .45rem;font-size:.66rem;line-height:1.3;color:rgba(255,255,255,.92);background:linear-gradient(180deg,transparent,rgba(30,10,45,.72))}
+.acard-photo figcaption a{color:#fff;text-decoration:underline}
+.acard-body{padding:1.3rem 1.4rem 1.5rem;display:flex;flex-direction:column;flex:1}
+.acard-body h3{margin:.1rem 0 .5rem}
+.acard-blurb{color:var(--ink,inherit);margin:0 0 .7rem}
+.acard .guide-points{margin:.4rem 0 .8rem}
+.acard .guide-points li{padding-bottom:.5rem;font-size:.93rem}
+.acard-towns{font-size:.82rem;color:var(--muted);margin:auto 0 1rem;padding-top:.2rem;font-weight:600}
+.acard .btn{align-self:flex-start}
+@media (max-width: 960px){.agrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width: 640px){.agrid{grid-template-columns:1fr}.coverage{padding:1rem}}
+
 /* Services */
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .pillar{
@@ -487,107 +510,230 @@ footer a:hover{color:#fff}
     <div class="section-head">
       <p class="eyebrow plum">Area Guides</p>
       <div class="star-div" aria-hidden="true"><svg width="16" height="16"><use href="#lone-star"/></svg></div>
-      <h2>Bridgeport, Decatur, and the North Texas communities I know by heart</h2>
+      <h2>All of Wise County and the six counties around it</h2>
       <p>I have lived and worked in this corner of Texas since 1984. These guides are here to help you get a feel for the land, the lakes, the town squares, and the drive into DFW — so you can decide what fits your next chapter.</p>
     </div>
-    <div class="tabs" role="tablist" aria-label="Area guides">
-      <button class="tab" role="tab" id="tab-bridgeport" aria-selected="true" aria-controls="guide-bridgeport">Bridgeport</button>
-      <button class="tab" role="tab" id="tab-decatur" aria-selected="false" aria-controls="guide-decatur">Decatur</button>
-      <button class="tab" role="tab" id="tab-dfw" aria-selected="false" aria-controls="guide-dfw">All of DFW &amp; North Texas</button>
+    <div class="tabs" role="tablist" aria-label="Area guide groups">
+      <button class="tab" role="tab" id="tab-wise" aria-selected="true" aria-controls="group-wise">Wise County</button>
+      <button class="tab" role="tab" id="tab-surround" aria-selected="false" aria-controls="group-surround">Surrounding Counties</button>
     </div>
 
-    <article class="guide active" id="guide-bridgeport" role="tabpanel" aria-labelledby="tab-bridgeport">
-      <div class="guide-copy">
-        <p class="eyebrow plum">Wise County</p>
-        <h3>Bridgeport &amp; Lake Bridgeport</h3>
-        <p>Bridgeport sits in the rolling hills of Wise County, about 40 miles northwest of downtown Fort Worth — a lakeside, small-town pace with a straight shot back into the metro when you need it.</p>
-        <ul class="guide-points">
-          <li><strong>Lake Bridgeport</strong> is a nearly 12,000-acre TRWD reservoir with a rocky bottom and clear blue water — a favorite for boating, fishing, and weekends on the water. A free public boat ramp sits near the dam, and the lake is open around the clock.</li>
-          <li><strong>Historic Halsell Street</strong> is the town's walkable main street for local dining and everyday stops.</li>
-          <li><strong>Northwest OHV Park</strong> (Endeavour Bridgeport Off-Road Park) draws riders and outdoor weekends just outside town.</li>
-          <li><strong>Bridgeport ISD</strong> serves Bridgeport, Lake Bridgeport, Runaway Bay, and western Wise County (always confirm campus assignment by address).</li>
-          <li>Housing here ranges from in-town homes to lakeside and acreage living, including nearby Runaway Bay.</li>
-          <li>The drive to Fort Worth is typically about 45–55 minutes, depending on where you start and the time of day.</li>
-        </ul>
-        <button class="btn btn-plum btn-sm" type="button" data-ask="Bridgeport">Ask June About Bridgeport</button>
+    <div class="agroup active" id="group-wise" role="tabpanel" aria-labelledby="tab-wise">
+      <div class="coverage" aria-label="Wise County communities I serve">
+        <p><strong>Every Wise County community</strong> — tap a town to ask June about it:</p>
+        <div class="chips"><button class="chip" type="button" data-ask="Decatur">Decatur</button><button class="chip" type="button" data-ask="Bridgeport">Bridgeport</button><button class="chip" type="button" data-ask="Runaway Bay">Runaway Bay</button><button class="chip" type="button" data-ask="Boyd">Boyd</button><button class="chip" type="button" data-ask="Aurora">Aurora</button><button class="chip" type="button" data-ask="Rhome">Rhome</button><button class="chip" type="button" data-ask="New Fairview">New Fairview</button><button class="chip" type="button" data-ask="Paradise">Paradise</button><button class="chip" type="button" data-ask="Cottondale">Cottondale</button><button class="chip" type="button" data-ask="Chico">Chico</button><button class="chip" type="button" data-ask="Alvord">Alvord</button><button class="chip" type="button" data-ask="Newark">Newark</button><button class="chip" type="button" data-ask="Greenwood">Greenwood</button><button class="chip" type="button" data-ask="Slidell">Slidell</button><button class="chip" type="button" data-ask="Crafton">Crafton</button></div>
       </div>
-      <div class="guide-art">
-        <div>
-          <h4>A feel for the place</h4>
-          <p>Sunrise on the lake, a quiet county road, and still close enough to Fort Worth for work, airports, and a night out. I live here — at Robinson's Rockin' R Farm — and I love showing this area to people who want room to breathe without leaving North Texas behind.</p>
+      <div class="agrid">
+      <article class="acard" id="area-decatur">
+        <figure class="acard-photo">
+          <img src="assets/areas/decatur.webp" width="1200" height="800" loading="lazy" decoding="async" alt="The historic pink granite Wise County Courthouse in Decatur, Texas">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Decatur_June_2018_01_(Wise_County_Courthouse).jpg" target="_blank" rel="noopener">Michael Barera</a> / CC BY-SA 4.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Wise County Seat</p>
+          <h3>Decatur</h3>
+          <p class="acard-blurb">The county seat, anchored by the 1896 Wise County Courthouse — pink granite in the Romanesque Revival style — and a walkable historic square with shops, dining, and community events.</p>
+          <ul class="guide-points"><li>Historic homes near the square, newer neighborhoods, and surrounding acreage</li><li>US-287 and US-380 make the drive toward Denton and Fort Worth straightforward — often around 40 minutes to Fort Worth</li></ul>
+          <p class="acard-towns">Decatur · LBJ National Grasslands nearby · Decatur ISD (confirm zoning by address)</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Decatur">Ask June About Decatur</button>
         </div>
-        <svg viewBox="0 0 360 180" aria-hidden="true" style="width:100%;height:160px;margin-top:auto">
-          <use href="#bluebonnet" x="20" y="20" width="50" height="100"/>
-          <use href="#bluebonnet" x="70" y="40" width="40" height="80"/>
-          <use href="#bluebonnet" x="250" y="16" width="54" height="108"/>
-          <use href="#bluebonnet" x="300" y="38" width="42" height="84"/>
-        </svg>
+      </article>
+      <article class="acard" id="area-bridgeport">
+        <figure class="acard-photo">
+          <img src="assets/areas/bridgeport.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Historic stone and brick storefronts in downtown Bridgeport, Texas">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Downtown_Bridgeport_1_Wiki_(1_of_1).jpg" target="_blank" rel="noopener">Renelibrary</a> / CC BY-SA 4.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Wise County</p>
+          <h3>Bridgeport</h3>
+          <p class="acard-blurb">Small-town pace in the rolling hills of western Wise County, about 40 miles northwest of downtown Fort Worth. Historic Halsell Street is the walkable main street for local dining and everyday stops. I live here, at Robinson&#x27;s Rockin&#x27; R Farm.</p>
+          <ul class="guide-points"><li>In-town homes, lakeside living, and acreage</li><li>Typically 45–55 minutes to Fort Worth, depending on where you start and the time of day</li></ul>
+          <p class="acard-towns">Bridgeport · Bridgeport ISD (confirm campus by address)</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Bridgeport">Ask June About Bridgeport</button>
+        </div>
+      </article>
+      <article class="acard" id="area-lake-bridgeport-runaway-bay">
+        <figure class="acard-photo">
+          <img src="assets/areas/lake-bridgeport-runaway-bay.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Illustrative lakefront scene with a boat dock, marina and golf course fairway on a North Texas reservoir">
+          <figcaption>Illustrative scene (AI-generated) — not a photo of a specific property</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Lake Living</p>
+          <h3>Lake Bridgeport &amp; Runaway Bay</h3>
+          <p class="acard-blurb">Lake Bridgeport is a nearly 12,000-acre TRWD reservoir with clear blue water, favored for boating and fishing. Runaway Bay and the surrounding shoreline bring lakefront homes, marinas, and golf-course views.</p>
+          <ul class="guide-points"><li>Lakefront, lake-view, and lake-access homes plus building lots</li><li>A free public boat ramp near the dam; the lake is open around the clock</li></ul>
+          <p class="acard-towns">Lake Bridgeport · Runaway Bay · Bridgeport ISD (confirm campus by address)</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Runaway Bay">Ask June About Lake Bridgeport &amp; Runaway Bay</button>
+        </div>
+      </article>
+      <article class="acard" id="area-boyd-aurora">
+        <figure class="acard-photo">
+          <img src="assets/areas/boyd-aurora.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Main street storefronts in Boyd, Texas">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Masonic_Lodge_479_Boyd.jpg" target="_blank" rel="noopener">Renegomezphotography</a> / CC BY-SA 4.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Wise County</p>
+          <h3>Boyd &amp; Aurora</h3>
+          <p class="acard-blurb">North Texas small-town and country-acreage living in southern Wise County, with historic Aurora just up the road. Quiet roads, room to spread out, and a straight shot toward Fort Worth and Denton.</p>
+          <ul class="guide-points"><li>Small-town homes, country acreage, and horse-friendly tracts</li><li>Great fit for buyers who want space without giving up the metro</li></ul>
+          <p class="acard-towns">Boyd · Aurora</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Boyd">Ask June About Boyd &amp; Aurora</button>
+        </div>
+      </article>
+      <article class="acard" id="area-rhome-new-fairview">
+        <figure class="acard-photo">
+          <img src="assets/areas/rhome-new-fairview.webp" width="1200" height="800" loading="lazy" decoding="async" alt="The Rhome, Texas city entry monument">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Rhome,_TX_entry_sign_IMG_7060.JPG" target="_blank" rel="noopener">Billy Hathorn</a> / CC BY-SA 3.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Highway 287 / 114 Corridor</p>
+          <h3>Rhome &amp; New Fairview</h3>
+          <p class="acard-blurb">A growing corridor along Highways 287 and 114 in southeast Wise County, where ranch estates, acreage, and new-construction neighborhoods sit within easy reach of Fort Worth and the Alliance area.</p>
+          <ul class="guide-points"><li>New builds, ranch-style estates, and acreage</li><li>Popular with commuters who want more land for their money</li></ul>
+          <p class="acard-towns">Rhome · New Fairview</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Rhome">Ask June About Rhome &amp; New Fairview</button>
+        </div>
+      </article>
+      <article class="acard" id="area-paradise-cottondale">
+        <figure class="acard-photo">
+          <img src="assets/areas/paradise-cottondale.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Rolling pasture and cedar-dotted hillside in the Wise County grasslands">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:LBJ_Grasslands_Hillside.jpg" target="_blank" rel="noopener">Eapender at English Wikipedia</a> / CC BY-SA 3.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Wise County</p>
+          <h3>Paradise &amp; Cottondale</h3>
+          <p class="acard-blurb">Rolling pastures, country homesteads, and rural acreage in eastern Wise County. If you picture a long gravel drive, a pond, and a porch with a view, this is the kind of country I love showing.</p>
+          <ul class="guide-points"><li>Homesteads, hobby farms, and acreage</li><li>Close to the Lyndon B. Johnson National Grasslands for hiking, riding, fishing, and hunting</li></ul>
+          <p class="acard-towns">Paradise · Cottondale</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Paradise">Ask June About Paradise &amp; Cottondale</button>
+        </div>
+      </article>
+      <article class="acard" id="area-chico-alvord">
+        <figure class="acard-photo">
+          <img src="assets/areas/chico-alvord.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Historic stone storefronts and soda fountain on the town square in Chico, Texas">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Chico_town_square.jpg" target="_blank" rel="noopener">Renelibrary</a> / CC BY-SA 3.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Northwest Wise County</p>
+          <h3>Chico &amp; Alvord</h3>
+          <p class="acard-blurb">Northwest Wise County ranchland and quiet small towns, bordering the Lyndon B. Johnson National Grasslands — more than 20,000 acres of open country for camping, hiking, horseback riding, fishing, and hunting.</p>
+          <ul class="guide-points"><li>Ranches, large acreage, and working land</li><li>Historic town squares and a true small-town feel</li></ul>
+          <p class="acard-towns">Chico · Alvord · Crafton nearby</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Chico">Ask June About Chico &amp; Alvord</button>
+        </div>
+      </article>
+      <article class="acard" id="area-newark">
+        <figure class="acard-photo">
+          <img src="assets/areas/newark.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Calm water and shoreline of Eagle Mountain Lake, Texas">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:EagleMountainLakePark.JPG" target="_blank" rel="noopener">Gordon Reid</a> / CC BY-SA 3.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Eagle Mountain Lake</p>
+          <h3>Newark</h3>
+          <p class="acard-blurb">Quiet lakeside living on the north side of Eagle Mountain Lake, with country roads, mature trees, and water just minutes from home — and Fort Worth within reach.</p>
+          <ul class="guide-points"><li>Lake-area homes, acreage, and building lots</li><li>A peaceful alternative to the busier lake communities</li></ul>
+          <p class="acard-towns">Newark · Eagle Mountain Lake</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Newark">Ask June About Newark</button>
+        </div>
+      </article>
       </div>
-    </article>
+    </div>
 
-    <article class="guide" id="guide-decatur" role="tabpanel" aria-labelledby="tab-decatur" hidden>
-      <div class="guide-copy">
-        <p class="eyebrow plum">Wise County Seat</p>
-        <h3>Decatur &amp; the Courthouse Square</h3>
-        <p>Decatur is the county seat of Wise County, anchored by a historic square and sitting on the Highway 287 and 380 corridors toward Denton and Fort Worth.</p>
-        <ul class="guide-points">
-          <li>The <strong>1896 Wise County Courthouse</strong> — pink granite, designed by J. Riely Gordon in the Romanesque Revival style — stands at the heart of the historic Town Square, with shops, dining, and community events around it.</li>
-          <li>Just outside town, the <strong>Lyndon B. Johnson National Grasslands</strong> offer more than 20,000 acres for camping, hiking, horseback riding, fishing, and hunting.</li>
-          <li>Nearby recreation also includes local wineries and outdoor sporting grounds.</li>
-          <li><strong>Decatur ISD</strong> serves the city and surrounding area (confirm zoning by address).</li>
-          <li>You'll find a mix of historic homes near the square, newer neighborhoods, and surrounding acreage.</li>
-          <li>US-287 and US-380 make the trip toward Denton and Fort Worth straightforward — often around 40 minutes to Fort Worth, depending on traffic and your starting point.</li>
-        </ul>
-        <button class="btn btn-plum btn-sm" type="button" data-ask="Decatur">Ask June About Decatur</button>
+    <div class="agroup" id="group-surround" role="tabpanel" aria-labelledby="tab-surround" hidden>
+      <div class="coverage" aria-label="Counties bordering Wise County">
+        <p><strong>All six counties that border Wise County</strong> — Parker, Tarrant, Denton, Jack, Montague, and Cooke — plus the broader DFW metro.</p>
       </div>
-      <div class="guide-art">
-        <div>
-          <h4>A feel for the place</h4>
-          <p>A pink-granite courthouse, a square you can walk, grassland just up the road, and highways that still get you to the metro. Decatur is where small-town Texas and North Texas convenience meet — and I spend a lot of time helping people buy and sell here.</p>
+      <div class="agrid">
+      <article class="acard" id="area-parker-county">
+        <figure class="acard-photo">
+          <img src="assets/areas/parker-county.webp" width="1200" height="800" loading="lazy" decoding="async" alt="The Parker County Courthouse in Weatherford, Texas">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Weatherford_May_2017_06_(Parker_County_Courthouse).jpg" target="_blank" rel="noopener">Michael Barera</a> / CC BY-SA 4.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Weatherford · Peach Capital of Texas</p>
+          <h3>Parker County</h3>
+          <p class="acard-blurb">Home of the &quot;Peach Capital of Texas,&quot; horse ranches, and lake life. Weatherford&#x27;s historic courthouse square anchors a county that blends small-town charm with easy access to Fort Worth.</p>
+          <ul class="guide-points"><li>Horse properties, ranches, and lake homes</li><li>Weatherford, Springtown, Azle, and Poolville</li></ul>
+          <p class="acard-towns">Weatherford · Springtown · Azle · Poolville</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Springtown">Ask June About Parker County</button>
         </div>
-        <svg viewBox="0 0 360 180" aria-hidden="true" style="width:100%;height:160px;margin-top:auto">
-          <use href="#bluebonnet" x="30" y="24" width="48" height="96"/>
-          <use href="#bluebonnet" x="80" y="44" width="36" height="72"/>
-          <use href="#bluebonnet" x="260" y="20" width="52" height="104"/>
-          <use href="#bluebonnet" x="308" y="40" width="40" height="80"/>
-        </svg>
+      </article>
+      <article class="acard" id="area-tarrant-county">
+        <figure class="acard-photo">
+          <img src="assets/areas/tarrant-county.webp" width="1200" height="800" loading="lazy" decoding="async" alt="The historic Fort Worth Stock Yards entrance arch in the Stockyards district">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Fort_Worth_Stock_Yards_Entrance_Wiki_(1_of_1).jpg" target="_blank" rel="noopener">Renelibrary</a> / CC BY-SA 4.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Fort Worth &amp; Suburbs</p>
+          <h3>Tarrant County</h3>
+          <p class="acard-blurb">From the Fort Worth Stockyards to the fast-growing suburbs of the northwest side, Tarrant County delivers urban energy, big-city amenities, and plenty of neighborhood choices.</p>
+          <ul class="guide-points"><li>City living, suburban neighborhoods, and lake-area homes</li><li>Fort Worth, Saginaw, Haslet, Keller, and Eagle Mountain Lake</li></ul>
+          <p class="acard-towns">Fort Worth · Saginaw · Haslet · Keller · Eagle Mountain Lake</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Fort Worth">Ask June About Tarrant County</button>
+        </div>
+      </article>
+      <article class="acard" id="area-denton-county">
+        <figure class="acard-photo">
+          <img src="assets/areas/denton-county.webp" width="1200" height="800" loading="lazy" decoding="async" alt="The Denton County Courthouse-on-the-Square framed by oak trees in Denton, Texas">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Denton_County_Courthouse_On_The_Square.jpg" target="_blank" rel="noopener">Michael Modecki</a> / CC BY-SA 4.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Historic Square &amp; Fast-Growing Corridor</p>
+          <h3>Denton County</h3>
+          <p class="acard-blurb">Denton&#x27;s historic courthouse square and university-town energy sit alongside one of the fastest-growing corridors in North Texas — from small-town Ponder and Krum to Flower Mound and Argyle.</p>
+          <ul class="guide-points"><li>Established neighborhoods, new communities, and acreage</li><li>Denton, Justin, Ponder, Krum, Flower Mound, and Argyle</li></ul>
+          <p class="acard-towns">Denton · Justin · Ponder · Krum · Flower Mound · Argyle</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Denton">Ask June About Denton County</button>
+        </div>
+      </article>
+      <article class="acard" id="area-jack-county">
+        <figure class="acard-photo">
+          <img src="assets/areas/jack-county.webp" width="1200" height="800" loading="lazy" decoding="async" alt="The restored Fort Richardson hospital building in Jacksboro, Texas">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:0011Fort_Richardson_Hospital_Jacksboro_Texas.jpg" target="_blank" rel="noopener">Mark Fisher</a> / CC BY-SA 3.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Jacksboro · Fort Richardson</p>
+          <h3>Jack County</h3>
+          <p class="acard-blurb">Wide-open ranchland, hunting and recreational acreage, and frontier history — Jacksboro is home to the restored Fort Richardson and the nearby lake.</p>
+          <ul class="guide-points"><li>Ranches, hunting land, and large tracts</li><li>Jacksboro, Lake Jacksboro, and Fort Richardson</li></ul>
+          <p class="acard-towns">Jacksboro · Lake Jacksboro · Fort Richardson</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Jacksboro">Ask June About Jack County</button>
+        </div>
+      </article>
+      <article class="acard" id="area-montague-county">
+        <figure class="acard-photo">
+          <img src="assets/areas/montague-county.webp" width="1200" height="800" loading="lazy" decoding="async" alt="The Montague County Courthouse in Montague, Texas">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Montague_county_courthouse.jpg" target="_blank" rel="noopener">Larry D</a> / CC BY 4.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Red River Valley</p>
+          <h3>Montague County</h3>
+          <p class="acard-blurb">The Red River Valley: historic western towns, a growing wine trail, and ranchland and acreage with an easy, unhurried pace.</p>
+          <ul class="guide-points"><li>Ranches, small-town homes, and country acreage</li><li>Bowie, Nocona, Saint Jo, and Sunset</li></ul>
+          <p class="acard-towns">Bowie · Nocona · Saint Jo · Sunset</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Bowie">Ask June About Montague County</button>
+        </div>
+      </article>
+      <article class="acard" id="area-cooke-county">
+        <figure class="acard-photo">
+          <img src="assets/areas/cooke-county.webp" width="1200" height="800" loading="lazy" decoding="async" alt="The Cooke County Courthouse in Gainesville, Texas">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Gainesville_June_2017_09_(Cooke_County_Courthouse).jpg" target="_blank" rel="noopener">Michael Barera</a> / CC BY-SA 4.0 via Wikimedia Commons</figcaption>
+        </figure>
+        <div class="acard-body">
+          <p class="eyebrow plum">Gainesville · Muenster</p>
+          <h3>Cooke County</h3>
+          <p class="acard-blurb">Rolling hills, German heritage, and Lake Ray Roberts. Gainesville&#x27;s historic courthouse and Muenster&#x27;s Bavarian-flavored traditions give the county a distinct character just north of Denton County.</p>
+          <ul class="guide-points"><li>In-town homes, hill-country-style acreage, and lake-area properties</li><li>Gainesville, Muenster, Valley View, and Lake Ray Roberts</li></ul>
+          <p class="acard-towns">Gainesville · Muenster · Valley View · Lake Ray Roberts</p>
+          <button class="btn btn-plum btn-sm" type="button" data-ask="Gainesville">Ask June About Cooke County</button>
+        </div>
+      </article>
       </div>
-    </article>
-
-    <article class="guide" id="guide-dfw" role="tabpanel" aria-labelledby="tab-dfw" hidden>
-      <div class="guide-copy">
-        <p class="eyebrow plum">Dallas–Fort Worth &amp; Beyond</p>
-        <h3>All of DFW &amp; North Texas</h3>
-        <p>I am based in Bridgeport, but I work with buyers and sellers across the metro and the counties that ring it. If you are relocating, moving closer to town, or looking for land a little farther out, we can start the search together.</p>
-        <p style="margin-bottom:.4rem"><strong>Counties I regularly serve</strong></p>
-        <p>Wise, Denton, Tarrant, Parker, Dallas, Montague, Cooke, Jack, and Palo Pinto.</p>
-        <p style="margin-bottom:.4rem"><strong>Communities I know well</strong></p>
-        <div class="chips" aria-label="Ask June about a community">
-          <button class="chip" type="button" data-ask="Boyd">Boyd</button>
-          <button class="chip" type="button" data-ask="Paradise">Paradise</button>
-          <button class="chip" type="button" data-ask="Rhome">Rhome</button>
-          <button class="chip" type="button" data-ask="Springtown">Springtown</button>
-          <button class="chip" type="button" data-ask="Justin">Justin</button>
-          <button class="chip" type="button" data-ask="Ponder">Ponder</button>
-          <button class="chip" type="button" data-ask="Runaway Bay">Runaway Bay</button>
-          <button class="chip" type="button" data-ask="Denton">Denton</button>
-          <button class="chip" type="button" data-ask="Fort Worth">Fort Worth</button>
-          <button class="chip" type="button" data-ask="elsewhere in DFW">Elsewhere in DFW</button>
-        </div>
+      <div class="coverage coverage-dfw">
+        <p><strong>Beyond the six:</strong> I also work with buyers and sellers across Dallas, Palo Pinto, and the rest of the Dallas–Fort Worth metro. If you are relocating, moving closer to town, or looking for land a little farther out, we can start the search together.</p>
         <button class="btn btn-plum btn-sm" type="button" data-ask="the DFW metro">Ask June About DFW</button>
       </div>
-      <div class="guide-art">
-        <div>
-          <h4>From the farm to the metro</h4>
-          <p>Some clients want a place on the lake. Some want a neighborhood closer to work or school. Some are bringing a business or a piece of land into the picture. Tell me what you are hoping for, and I will help you look in the parts of North Texas that actually fit.</p>
-        </div>
-        <svg viewBox="0 0 360 180" aria-hidden="true" style="width:100%;height:160px;margin-top:auto">
-          <use href="#bluebonnet" x="24" y="28" width="46" height="92"/>
-          <use href="#bluebonnet" x="270" y="22" width="50" height="100"/>
-          <use href="#bluebonnet" x="318" y="42" width="36" height="72"/>
-        </svg>
-      </div>
-    </article>
+    </div>
   </div>
 </section>
 
@@ -776,17 +922,37 @@ footer a:hover{color:#fff}
             <label for="area">Area of interest</label>
             <select id="area" name="area">
               <option value="">Choose an area…</option>
-              <option>Bridgeport</option>
               <option>Decatur</option>
+              <option>Bridgeport</option>
               <option>Runaway Bay</option>
+              <option>Lake Bridgeport</option>
               <option>Boyd</option>
-              <option>Paradise</option>
+              <option>Aurora</option>
               <option>Rhome</option>
+              <option>New Fairview</option>
+              <option>Paradise</option>
+              <option>Cottondale</option>
+              <option>Chico</option>
+              <option>Alvord</option>
+              <option>Newark</option>
+              <option>Greenwood</option>
+              <option>Slidell</option>
+              <option>Crafton</option>
+              <option>Parker County</option>
               <option>Springtown</option>
+              <option>Weatherford</option>
+              <option>Tarrant County</option>
+              <option>Fort Worth</option>
+              <option>Denton County</option>
               <option>Justin</option>
               <option>Ponder</option>
               <option>Denton</option>
-              <option>Fort Worth</option>
+              <option>Jack County</option>
+              <option>Jacksboro</option>
+              <option>Montague County</option>
+              <option>Bowie</option>
+              <option>Cooke County</option>
+              <option>Gainesville</option>
               <option>elsewhere in DFW</option>
             </select>
           </div>
@@ -863,12 +1029,11 @@ footer a:hover{color:#fff}
     toggle.setAttribute('aria-expanded','false');
   }));
 
-  // Tabs
+  // Tabs (Wise County / Surrounding Counties)
   const tabs = [...document.querySelectorAll('.tab')];
   const panels = {
-    'tab-bridgeport': document.getElementById('guide-bridgeport'),
-    'tab-decatur': document.getElementById('guide-decatur'),
-    'tab-dfw': document.getElementById('guide-dfw')
+    'tab-wise': document.getElementById('group-wise'),
+    'tab-surround': document.getElementById('group-surround')
   };
   function selectTab(id){
     tabs.forEach(t => {
