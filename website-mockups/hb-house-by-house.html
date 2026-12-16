@@ -247,5 +247,5 @@ const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)retur
 document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 const menu=document.getElementById('menu');document.getElementById('more').onclick=e=>{e.preventDefault();menu.classList.add('open')};
 menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{if(a.id==='close')e.preventDefault();menu.classList.remove('open')}));
-<\/script>
+</script>
 </body></html>
